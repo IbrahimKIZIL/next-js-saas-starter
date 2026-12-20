@@ -124,3 +124,6 @@ While this template is intentionally minimal and to be used as a learning resour
 - https://achromatic.dev
 - https://shipfa.st
 - https://makerkit.dev
+## Maintenance Status
+- Open-source review pending; tracking setup, checks, and issue triage notes.
+- See `.env.example` for required environment variables (no secrets committed).
